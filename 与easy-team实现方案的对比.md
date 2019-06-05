@@ -22,7 +22,7 @@ easy-team实现方式
 - easy-team的方案需要在webpack配置中指定构建模式且一个时间只能使用一个构建模式。
 - 本项目支持同时启动ssr与csr，执行npm start时，7001端口为ssr应用，8000端口为csr应用。同时我们ssr与csr共用同一套模版，防止你重复在两个地方编写。
 
-## 热更新
+## 热替换
 
 - easy-team直接用webpack-hot-middleware来实现hmr，
 - 我们的初版方案也是自己用dev-middleware hot-middleware 中间件做了个cli来实现客户端打包以及hmr，后来抛弃了自己造轮子的想法，直接用社区现成的webpack-dev-server来实现。
