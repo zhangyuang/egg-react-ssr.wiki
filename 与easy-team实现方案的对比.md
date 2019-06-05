@@ -9,7 +9,7 @@ easy-team的作者，是我在uc实习的时候认识的，当时他帮助了我
 easy-team实现方式
 ![easy](https://img.alicdn.com/tfs/TB1LAECbEKF3KVjSZFEXXXExFXa-996-664.png)
 
-- easy-team的方案本地开发采用了在Node中启动webpack编译bundle的方案，将服务端bundle打包在内存中，agent进程通过memory-fs提供的api来读取文件内容，并且通过worker与agent进程的通信，来让worker进程可以获取到文件的字符串内容。然后采用了Node的runInNewContext api，类似与eval的方式去执行js字符串。
+- easy-team的方案本地开发采用了在Node中启动webpack编译bundle的方案，将服务端bundle打包在内存中，agent进程通过memory-fs提供的api来读取文件内容，并且通过worker与agent进程的通信，来让worker进程可以获取到文件的字符串内容。然后采用了Node的runInNewContext api，类似于eval的方式去执行js字符串。
 
 - 本项目本地开发采用的方案为直接将服务端bundle打包到本地硬盘，通过webpack --watch的方式，来实现更新，同时本地开发的时候每次加载之前清空require bundle的缓存保证刷新后server端的内容与client端一致。上手难度低，实现代码更少。
 
