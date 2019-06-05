@@ -30,5 +30,5 @@ easy-team实现方式
 ## 构建
 
 - easy-team由于是很成熟的项目，所以自己写了个webpack的封装方案。就个人感觉而言，类似于[umi](https://umijs.org/zh/)，扩展它的webpack配置需要使用class 继承的方式。优势是支持多个框架Vue, React, Weex，且支持自动分析entry。
-- umi, 可插拔的企业级React，应用框架，umi框架的SSR实现也是我们贡献的，即将发布。umi框架的功能实现以及扩展基于插件的形式。你只需一个 umi 依赖就可启动开发，无需安装 react、preact、webpack、react-router、babel、jest 等等。支持约定式路由，无需手动编写路由文件。
+- umi, 蚂蚁金服出品可插拔的企业级React应用框架，作者同时也是dva的作者。umi框架的SSR实现也是我们贡献的，即将发布。umi框架的功能实现以及扩展基于插件的形式。你只需一个 umi 依赖就可启动开发，无需安装 react、preact、webpack、react-router、babel、jest 等等。支持约定式路由，无需手动编写路由文件。
 - 本项目是基于create-react-app脚手架，执行npm run eject后的webpack配置进行修改。cra的配置已经适用于绝大多数项目，所以本项目基础的webpack配置已经适用于绝大多数项目。同时我们暂时没有封装构建配置的打算，不想将一些关键配置隐藏为黑盒在开发者面前。而且类似于这种封装配置的react框架业界已经有很多了，不想重复造轮子。如果你不想在项目中保留webpack配置，想使用封装好的方案。可以采用umi框架。
