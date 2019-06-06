@@ -1,6 +1,6 @@
 # 前言
 
-next.js是很成熟的搭建React SSR应用的框架。其作者兄弟同样也是Vue SSR应用框架nuxt.js作者。在本项目egg + react + ssr骨架的实现过程中，也有很多思想参考next.js。在此过程中对next.js的源码有了一定的了解。下面给出本应用与next.js的不同之处。如有差错，欢迎刊误。
+next.js是很成熟的搭建React SSR应用的框架。其作者兄弟同样也是Vue SSR应用框架nuxt.js作者。在本项目egg + react + ssr骨架的实现过程中，也有很多思想参考next.js。在此过程中对next.js的源码有了一定的了解。本应用几经改良后，在此处给出本应用与next.js的不同之处。如有差错，欢迎刊误。
 
 # 方案对比
 
