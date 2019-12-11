@@ -16,8 +16,8 @@ next.js是很成熟的搭建React SSR应用的框架。其作者兄弟同样也�
 
 ## 路由
 
-- next.js将react-router搬到项目中，且加入了非常多的自定义方法是个黑盒。使用声明式路由无需手动编写路由配置
-- 本应用直接使用react-router,将egg router与react-router的配置合并为一个字段进行维护
+- next.js将react-router搬到项目中，且加入了非常多的自定义方法是个黑盒。使用声明式路由无需手动编写路由配置。
+- 本应用直接使用react-router,依旧使用传统的spa应用的使用方式手动编写路由规则的方式，更加方便你去控制你的项目结构。并将egg router与react-router的配置合并为一个字段进行维护
 
 ## ssr/csr
 
@@ -28,11 +28,6 @@ next.js是很成熟的搭建React SSR应用的框架。其作者兄弟同样也�
 
 - next.js采用hot-middleware + webpackHotDevClient.js实现
 - 本应用直接用社区的热门库webpack-dev-server实现
-
-## 生产环境部署
-
-- next.js使用Node原生的http模块来实现Node Server，且绑定的很紧，很难替换为其他框架，且构建生成的服务端和客户端bundle都较大
-- 本应用使用egg作为Node框架，生产环境可以利用cluster充分发挥多核cpu的优势，很容易替换为其他框架作为Node Server。且生成的bundle较小。
 
 # 总结
 
